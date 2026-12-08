@@ -111,7 +111,7 @@ export function HeroEditorial({ gpu }: HeroEditorialProps) {
             </MagneticButton>
 
             <MagneticButton
-              href="/Dishant_H_Pawar_Resume.pdf"
+              href={`${import.meta.env.BASE_URL}Dishant_H_Pawar_Resume.pdf`}
               download="Dishant_H_Pawar_Resume.pdf"
               ariaLabel="Download Dishant H. Pawar Resume PDF"
               className="inline-flex items-center gap-2.5 rounded-full border border-[#F5F3EE]/18 bg-[#F5F3EE]/[0.03] px-6 py-3.5 text-[13px] font-medium tracking-[0.06em] uppercase text-[#F5F3EE] transition-colors hover:border-[#527BFF] hover:bg-[#527BFF]/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#527BFF]"
